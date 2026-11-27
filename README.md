@@ -13,3 +13,7 @@ Die Seite ist statisch: `index.html` öffnen oder den Ordner auf einen beliebige
 ## Rechte
 
 Der Film zeigt einen gerenderten digitalen Doppelgänger von Felix. Die Fotos der Mandalorianer-Rüstung sind Fan-Arbeit und nicht verkäuflich. Texturen des Gehäuses stammen von ambientCG (CC0), Kartendaten von Natural Earth (gemeinfrei), Schriften unter SIL OFL.
+
+## Helm-System FW-H1
+
+Unter `modelle/` liegen druckbare, geschlossene STL-Dateien (Maße in mm): Kuppel, zwei Wangenplatten, Nackenschutz, Kamm, Antenne und zwei Ohrmodule. Sie sind um das Visier MK I und einen Kopfumfang von 58 cm gerechnet. `werkzeug/helm_bauen.py` erzeugt sie neu. Im Konfigurator des Werkgeräts sind sie noch nicht eingebaut.
