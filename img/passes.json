@@ -1,0 +1,32 @@
+{
+ "passes": {
+  "red": {
+   "scale": 0.9255414019644259
+  },
+  "amber": {
+   "scale": 0.9579666094124254
+  },
+  "halo": {
+   "scale": 0.7160799543201918
+  },
+  "top": {
+   "scale": 0.14404754685759494
+  },
+  "glint": {
+   "scale": 9.841312351608005
+  }
+ },
+ "glint_px": [
+  0.4666666666666667,
+  0.386
+ ],
+ "film": {
+  "datei": "hereinlauf.mp4",
+  "datei_webm": "hereinlauf.webm",
+  "quelle": "site/hero/film.webm (Hereinlauf, T0 … T_ende der Hero-Sektion)",
+  "abgestimmt": "wie KENNUNG_FS im Lack: Gamma 2,2 · Skala 0,5732 · Reflex der Enthüllung · ACES bei Belichtung 0,9 · Gamma (werkzeug: Scratchpad grade.py)",
+  "T0": 7.008333333333334,
+  "T_ende": 11.8,
+  "dauer": 4.791666666666667
+ }
+}
